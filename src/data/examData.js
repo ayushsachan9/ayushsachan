@@ -2,12 +2,12 @@
  * Sem 5 Exam Checklist Data - Updated with Daily Revision Matrix
  * Sourced directly from Google Sheets:
  * https://docs.google.com/spreadsheets/d/1CU7k947OSUN48a_vnTSlqZCUDrAgrfWbkDGSTD1dBoQ/edit?usp=sharing
- * Semester 5 Exams begin: 12 Dec 2026
+ * Semester 5 Exams begin: 3 Jan 2027
  */
 
 export const examMeta = {
   title: "Sem 5 Exam Checklist & Revision Tracker",
-  examStartDate: "2026-12-12T09:00:00+05:30",
+  examStartDate: "2027-01-03T09:00:00+05:30",
   sheetUrl: "https://docs.google.com/spreadsheets/d/1CU7k947OSUN48a_vnTSlqZCUDrAgrfWbkDGSTD1dBoQ/edit?usp=sharing",
   degree: "B.Tech Electronics & Communication Engineering (ECE)",
   semester: "Semester 5 (AKTU)",
@@ -46,6 +46,25 @@ export const dateColumns = [
   { key: '13/12', label: '13 Dec', isToday: false },
   { key: '14/12', label: '14 Dec', isToday: false },
   { key: '15/12', label: '15 Dec', isToday: false },
+  { key: '16/12', label: '16 Dec', isToday: false },
+  { key: '17/12', label: '17 Dec', isToday: false },
+  { key: '18/12', label: '18 Dec', isToday: false },
+  { key: '19/12', label: '19 Dec', isToday: false },
+  { key: '20/12', label: '20 Dec', isToday: false },
+  { key: '21/12', label: '21 Dec', isToday: false },
+  { key: '22/12', label: '22 Dec', isToday: false },
+  { key: '23/12', label: '23 Dec', isToday: false },
+  { key: '24/12', label: '24 Dec', isToday: false },
+  { key: '25/12', label: '25 Dec', isToday: false },
+  { key: '26/12', label: '26 Dec', isToday: false },
+  { key: '27/12', label: '27 Dec', isToday: false },
+  { key: '28/12', label: '28 Dec', isToday: false },
+  { key: '29/12', label: '29 Dec', isToday: false },
+  { key: '30/12', label: '30 Dec', isToday: false },
+  { key: '31/12', label: '31 Dec', isToday: false },
+  { key: '1/1', label: '1 Jan', isToday: false },
+  { key: '2/1', label: '2 Jan', isToday: false },
+  { key: '3/1', label: '3 Jan', isToday: false },
 ];
 
 export const subjectsData = [

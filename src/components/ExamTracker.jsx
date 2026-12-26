@@ -76,7 +76,7 @@ export default function ExamTracker({ onNavigateHome, onNavigateDaily }) {
   const [copiedNotification, setCopiedNotification] = useState(false);
   const [collapsedSubjects, setCollapsedSubjects] = useState({});
 
-  // Countdown timer to Dec 12, 2026
+  // Countdown timer to Jan 3, 2027
   const [timeLeft, setTimeLeft] = useState({ days: 0, hours: 0, minutes: 0, seconds: 0 });
 
   useEffect(() => {
@@ -185,7 +185,7 @@ export default function ExamTracker({ onNavigateHome, onNavigateDaily }) {
     const completed = flatUnitsList.filter((u) => matrixData[u.id]?.complete).length;
     const studied = flatUnitsList.filter((u) => matrixData[u.id]?.studied).length;
     const rev1 = flatUnitsList.filter((u) => matrixData[u.id]?.rev1).length;
-    const text = `Ayush Sachan's Sem 5 Study Tracker: ${completed}/30 Completed (${Math.round((completed / 30) * 100)}%) | ${studied}/30 Studied | ${rev1}/30 Rev 1. Target Exam: Dec 12, 2026. https://ayushsachan.in/exam`;
+    const text = `Ayush Sachan's Sem 5 Study Tracker: ${completed}/30 Completed (${Math.round((completed / 30) * 100)}%) | ${studied}/30 Studied | ${rev1}/30 Rev 1. Target Exam: Jan 3, 2027. https://ayushsachan.in/exam`;
     navigator.clipboard.writeText(text);
     setCopiedNotification(true);
     setTimeout(() => setCopiedNotification(false), 2500);
@@ -354,7 +354,7 @@ export default function ExamTracker({ onNavigateHome, onNavigateDaily }) {
               <div className="flex items-center justify-between gap-3 text-xs text-neutral-400 mb-3 pb-2 border-b border-neutral-800">
                 <span className="flex items-center gap-1.5 font-medium text-neutral-300">
                   <Calendar className="w-3.5 h-3.5 text-amber-400" />
-                  Exams Start: 12 Dec 2026
+                  Exams Start: 3 Jan 2027
                 </span>
                 <span className="text-[11px] text-amber-400 font-mono font-semibold bg-amber-400/10 px-2 py-0.5 rounded">
                   {timeLeft.days}d {timeLeft.hours}h left
