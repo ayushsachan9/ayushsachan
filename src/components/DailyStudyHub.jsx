@@ -194,7 +194,7 @@ export default function DailyStudyHub({ onNavigateHome, onNavigateExam }) {
     return `${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`;
   };
 
-  // Days left to Dec 4
+  // Days left to Dec 12
   const daysLeft = useMemo(() => {
     const target = new Date(examMeta.examStartDate).getTime();
     const diff = target - new Date().getTime();
